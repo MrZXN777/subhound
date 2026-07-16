@@ -1,0 +1,20 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+subhound
+subhound-*
+
+# Output
+*.out
+*.log
+report.html
+out.json
+findings.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
